@@ -1,0 +1,41 @@
+name: paper-trade
+
+on:
+  schedule:
+    - cron: "3 * * * *"      # every hour at 3 minutes past (UTC)
+  workflow_dispatch:          # lets you press "Run workflow" manually
+
+permissions:
+  contents: write
+
+concurrency:
+  group: paper-trade
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: "pip"
+
+      - name: Install packages
+        run: pip install -r requirements.txt
+
+      - name: Run the paper-trading bot
+        run: python bot.py
+
+      - name: Save results back to the repository
+        if: always()
+        run: |
+          git config user.name "paper-bot"
+          git config user.email "paper-bot@users.noreply.github.com"
+          git add data STATUS.md
+          git diff --cached --quiet || git commit -m "paper update $(date -u '+%Y-%m-%d %H:%M') UTC"
+          git pull --rebase || true
+          git push
