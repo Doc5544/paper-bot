@@ -1,5 +1,5 @@
 # Paper trading status
-_Updated 2026-12-03 11:22 UTC_
+_Updated 2026-12-03 14:09 UTC_
 
 **Balance:** $10,000.00  |  **Return:** +0.0%  |  **Drawdown from peak:** 0.0%
 
@@ -12,5 +12,5 @@ None
 None yet
 
 ## Data health
-- GOLD: latest 1h bar 2026-12-03 11:11:57 UTC
-- BTC: latest 1h bar 2026-12-03 11:00:00 UTC
+- GOLD: latest 1h bar 2026-12-03 13:59:04 UTC
+- BTC: latest 1h bar 2026-12-03 14:00:00 UTC
