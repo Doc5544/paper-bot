@@ -1,23 +1,23 @@
 # Paper trading status
-_Updated 2026-12-31 10:31 UTC_
+_Updated 2026-12-31 18:35 UTC_
 
-**Balance:** $9,701.10  |  **Return:** -3.0%  |  **Drawdown from peak:** 3.0%
+**Balance:** $9,649.68  |  **Return:** -3.5%  |  **Drawdown from peak:** 3.5%
 
-Closed trades: **3** | win rate **0%** | profit factor **0.00** | avg R **-1.01** | worst drawdown (closed trades) **2.0%**
+Closed trades: **4** | win rate **0%** | profit factor **0.00** | avg R **-1.02** | worst drawdown (closed trades) **2.5%**
 
 ## Open positions
 | Asset | Sleeve | Side | Entry time (UTC) | Entry | Stop | Target | Risk % | Unrealised R |
 |---|---|---|---|---|---|---|---|---|
-| GOLD | B | SHORT | 2026-12-29 16:00:00 | 3576.60 | 3617.89 | 3494.02 | 1.00 | +0.04 |
-| BTC | C | LONG | 2026-12-31 01:00:00 | 50977.20 | 50468.95 | 54026.70 | 0.50 | -0.42 |
+| GOLD | B | SHORT | 2026-12-29 16:00:00 | 3576.60 | 3617.89 | 3494.02 | 1.00 | -0.34 |
 
 ## Last 10 closed trades
 | Exit time | Asset | Sleeve | Side | R | P&L $ | Why |
 |---|---|---|---|---|---|---|
+| 2026-12-31 14:00:00 | BTC | C | LONG | -1.06 | -51.42 | stop |
 | 2026-12-24 02:00:00 | GOLD | B | SHORT | -1.01 | -98.79 | stop |
 | 2026-12-16 23:00:00 | GOLD | B | SHORT | -1.01 | -99.59 | stop |
 | 2026-12-10 01:00:00 | GOLD | C | LONG | -1.00 | -100.51 | stop |
 
 ## Data health
-- GOLD: latest 1h bar 2026-12-31 10:04:56 UTC
-- BTC: latest 1h bar 2026-12-31 10:00:00 UTC
+- GOLD: latest 1h bar 2026-12-31 18:04:59 UTC
+- BTC: latest 1h bar 2026-12-31 18:00:00 UTC
