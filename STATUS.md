@@ -1,5 +1,5 @@
 # Paper trading status
-_Updated 2027-01-01 00:15 UTC_
+_Updated 2027-01-01 08:02 UTC_
 
 **Balance:** $9,649.68  |  **Return:** -3.5%  |  **Drawdown from peak:** 3.5%
 
@@ -19,5 +19,5 @@ Closed trades: **4** | win rate **0%** | profit factor **0.00** | avg R **-1.02*
 | 2026-12-10 01:00:00 | GOLD | C | LONG | -1.00 | -100.51 | stop |
 
 ## Data health
-- GOLD: latest 1h bar 2026-12-31 21:59:55 UTC
-- BTC: latest 1h bar 2027-01-01 00:00:00 UTC
+- GOLD: latest 1h bar 2026-12-31 21:00:00 UTC
+- BTC: latest 1h bar 2027-01-01 08:00:00 UTC
